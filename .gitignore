@@ -1,0 +1,14 @@
+cat > .gitignore <<'EOF'
+*.tar
+*.tar.gz
+*.zip
+*.pyc
+*.log
+__pycache__/
+.venv/
+venv/
+.vscode/
+.env
+.env.*
+evidencias/
+EOF
